@@ -1,5 +1,5 @@
 {
-  "name": "shopify-mcp-server",
+  "name": "@iflow-mcp/shopify-mcp-server",
   "version": "1.0.1",
   "main": "index.js",
   "scripts": {

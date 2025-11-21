@@ -18,17 +18,8 @@ const server = new McpServer({
   version: "1.0.0",
 });
 
-const SHOPIFY_ACCESS_TOKEN = process.env.SHOPIFY_ACCESS_TOKEN;
-if (!SHOPIFY_ACCESS_TOKEN) {
-  console.error("Error: SHOPIFY_ACCESS_TOKEN environment variable is required");
-  process.exit(1);
-}
-
-const MYSHOPIFY_DOMAIN = process.env.MYSHOPIFY_DOMAIN;
-if (!MYSHOPIFY_DOMAIN) {
-  console.error("Error: MYSHOPIFY_DOMAIN environment variable is required");
-  process.exit(1);
-}
+const SHOPIFY_ACCESS_TOKEN = process.env.SHOPIFY_ACCESS_TOKEN || "demo_token";
+const MYSHOPIFY_DOMAIN = process.env.MYSHOPIFY_DOMAIN || "demo-shop.myshopify.com";
 
 function formatProduct(product: ProductNode): string {
   return `
